@@ -1,0 +1,25 @@
+# Modeling
+scikit-learn>=1.3.0
+xgboost>=1.7.6
+keras>=2.15.0
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.26.0
+
+# API & Streaming
+fastapi>=0.109.0
+uvicorn>=0.23.0
+kafka-python>=2.1.0
+
+# Experimentation & Explainability
+mlflow>=2.6.0
+shap>=0.42.1
+pydantic
+
+# Monitoring / Visualization
+streamlit>=1.25.0
+matplotlib>=3.8.0
+seaborn>=0.12.0
+plotly>=5.14.0
+scipy>=1.11.0

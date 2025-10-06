@@ -1,0 +1,68 @@
+{
+  "random_forest": {
+    "baseline": {
+      "Model": "RF-Baseline",
+      "Accuracy": 0.677,
+      "Precision": 0.6723,
+      "Recall": 0.7576,
+      "F1-Score": 0.7124,
+      "AUC-ROC": 0.6931,
+      "Avg_Prediction_Time_ms": 0.11
+    },
+    "tuned": {
+      "Model": "RF-Tuned",
+      "Accuracy": 0.685,
+      "Precision": 0.6784,
+      "Recall": 0.767,
+      "F1-Score": 0.72,
+      "AUC-ROC": 0.6933,
+      "Avg_Prediction_Time_ms": 0.26
+    },
+    "best_params": {
+      "max_depth": 10,
+      "min_samples_leaf": 4,
+      "min_samples_split": 10,
+      "n_estimators": 300
+    },
+    "cv_score": 0.6777900166058061,
+    "improvement_auc": 0.00019999999999997797
+  },
+  "xgboost": {
+    "tuned": {
+      "Model": "XGBoost-Tuned",
+      "Accuracy": 0.657,
+      "Precision": 0.6673,
+      "Recall": 0.6989,
+      "F1-Score": 0.6827,
+      "AUC-ROC": 0.6895,
+      "Avg_Prediction_Time_ms": 0.01
+    },
+    "best_params": {
+      "subsample": 0.8,
+      "n_estimators": 300,
+      "max_depth": 12,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.9
+    },
+    "cv_score": 0.7095820025992102
+  },
+  "threshold_optimization": {
+    "optimal_f1_threshold": 0.43999999999999984,
+    "optimal_f1_score": 0.7249134948096886,
+    "optimal_precision_threshold": 0.8099999999999996,
+    "optimal_recall_threshold": 0.1
+  },
+  "error_analysis": {
+    "false_positives": 192,
+    "false_negatives": 123,
+    "correct_predictions": 685
+  },
+  "final_model": {
+    "Model": "RF-Tuned-OptimalThreshold",
+    "Accuracy": 0.682,
+    "Precision": 0.6672,
+    "Recall": 0.7936,
+    "F1-Score": 0.7249,
+    "AUC-ROC": 0.6933
+  }
+}

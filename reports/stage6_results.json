@@ -1,0 +1,172 @@
+{
+  "drift_detection": {
+    "features_monitored": 4,
+    "features_drifting": 0,
+    "drift_details": [
+      {
+        "Feature": "transactionAmount",
+        "Drift_Detected": false,
+        "P_Value": 0.450797,
+        "KS_Statistic": 0.0264,
+        "Status": "\u2705 OK"
+      },
+      {
+        "Feature": "transactionVelocity",
+        "Drift_Detected": false,
+        "P_Value": 0.97532,
+        "KS_Statistic": 0.0147,
+        "Status": "\u2705 OK"
+      },
+      {
+        "Feature": "previousChargebackHistory",
+        "Drift_Detected": false,
+        "P_Value": 0.242859,
+        "KS_Statistic": 0.0315,
+        "Status": "\u2705 OK"
+      },
+      {
+        "Feature": "isInternational",
+        "Drift_Detected": false,
+        "P_Value": 0.999999,
+        "KS_Statistic": 0.0084,
+        "Status": "\u2705 OK"
+      }
+    ]
+  },
+  "fraud_patterns": {
+    "total_transactions": 5000,
+    "fraud_count": 2638,
+    "fraud_rate": 0.5276,
+    "patterns": {
+      "transactionID": {
+        "top_fraud_values": {
+          "TXN000002": 0.0003790750568612585,
+          "TXN000004": 0.0003790750568612585,
+          "TXN000006": 0.0003790750568612585
+        }
+      },
+      "customerID": {
+        "top_fraud_values": {
+          "CUST174": 0.004927975739196361,
+          "CUST187": 0.004927975739196361,
+          "CUST234": 0.004927975739196361
+        }
+      },
+      "transactionTime": {
+        "top_fraud_values": {
+          "18-09-2025 20:11": 0.0011372251705837756,
+          "14-09-2025 12:02": 0.0011372251705837756,
+          "31-08-2025 04:34": 0.0011372251705837756
+        }
+      },
+      "merchantCategory": {
+        "top_fraud_values": {
+          "Others": 0.25815011372251706,
+          "Travel": 0.2577710386656558,
+          "Food": 0.25018953752843065
+        }
+      },
+      "deviceType": {
+        "top_fraud_values": {
+          "Mobile": 0.33965125094768767,
+          "Web": 0.33206974981046244,
+          "POS": 0.3282789992418499
+        }
+      },
+      "geoLocation": {
+        "top_fraud_values": {
+          "Virgin Islands": 0.0018953752843062926,
+          "Bonaire": 0.0011372251705837756,
+          "Macao-Aloha": 0.000758150113722517
+        }
+      },
+      "paymentMethod": {
+        "top_fraud_values": {
+          "CreditCard": 0.33775587566338133,
+          "Wallet": 0.3309325246398787,
+          "NetBanking": 0.3282789992418499
+        }
+      },
+      "transactionVelocity": {
+        "top_fraud_values": {
+          "8": 0.07657316148597422,
+          "6": 0.0758150113722517,
+          "2": 0.07088703563305535
+        }
+      },
+      "ipAddress": {
+        "top_fraud_values": {
+          "0": 0.0018953752843062926,
+          "1": 0.0011372251705837756,
+          "f4d7:1596:9aea:0b5f:a1e6:f9e5:3e0e:ae2f": 0.0003790750568612585
+        }
+      },
+      "browserFingerprint": {
+        "top_fraud_values": {
+          "RHI8TJ7BOUVI": 0.0003790750568612585,
+          "SVWUHBJRADYU": 0.0003790750568612585,
+          "FTYB7NWFDGQN": 0.0003790750568612585
+        }
+      },
+      "previousChargebackHistory": {
+        "top_fraud_values": {
+          "0": 0.26383623957543595,
+          "2": 0.24829416224412434,
+          "1": 0.24336618650492797
+        }
+      },
+      "transactionAmount": {
+        "fraud_mean": 2915.1041319181195,
+        "genuine_mean": 2129.981223539374,
+        "fraud_std": 1339.9026908204155
+      },
+      "isInternational": {
+        "fraud_mean": 0.14783927217589082,
+        "genuine_mean": 0.26079593564775616,
+        "fraud_std": 0.4950811074354158
+      }
+    }
+  },
+  "business_impact": {
+    "monthly_transactions": 100000,
+    "fraud_rate": 0.5276,
+    "fraud_prevented_value_usd": 6280550.399999999,
+    "fraud_loss_usd": 1633449.6,
+    "false_positive_cost_usd": 51710.832383124296,
+    "net_benefit_usd": 4595389.967616875,
+    "infrastructure_cost_usd": 3600,
+    "roi_percent": 127549.72132269097
+  },
+  "recommendations": [
+    {
+      "priority": "HIGH",
+      "category": "Model Performance",
+      "recommendation": "Deploy RF-Tuned model with optimal threshold (0.44)",
+      "expected_impact": "Catch 79.4% of fraud, save $4,595,390/month"
+    },
+    {
+      "priority": "HIGH",
+      "category": "Feature Engineering",
+      "recommendation": "Add customer transaction history and device fingerprint features",
+      "expected_impact": "Target +5-10% AUC improvement"
+    },
+    {
+      "priority": "MEDIUM",
+      "category": "Drift Monitoring",
+      "recommendation": "Monitor 0 drifting features weekly, retrain if AUC drops >5%",
+      "expected_impact": "Maintain model performance over time"
+    },
+    {
+      "priority": "MEDIUM",
+      "category": "Scalability",
+      "recommendation": "Implement hybrid RF (accuracy) + XGBoost (speed) with load balancing",
+      "expected_impact": "Achieve 10K TPS with 1559 workers"
+    },
+    {
+      "priority": "LOW",
+      "category": "Threshold Tuning",
+      "recommendation": "A/B test thresholds 0.35-0.50 to optimize precision-recall trade-off",
+      "expected_impact": "Fine-tune FP rate based on business KPIs"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.652,
+    "precision": 0.6636,
+    "recall": 0.6913,
+    "f1": 0.6772,
+    "auc_roc": 0.6632,
+    "latency_mean_ms": 0.5537605285644531,
+    "latency_p95_ms": 0.6356477737426757
+  },
+  "random_forest": {
+    "accuracy": 0.677,
+    "precision": 0.6723,
+    "recall": 0.7576,
+    "f1": 0.7124,
+    "auc_roc": 0.6931,
+    "latency_mean_ms": 31.93387746810913,
+    "latency_p95_ms": 35.92709302902222
+  },
+  "best_model": "Random Forest",
+  "num_features": 14,
+  "top_features_lr": [
+    {
+      "Feature": "transactionAmount",
+      "Coefficient": 0.5819
+    },
+    {
+      "Feature": "isInternational",
+      "Coefficient": 0.2537
+    },
+    {
+      "Feature": "paymentMethod",
+      "Coefficient": 0.0856
+    },
+    {
+      "Feature": "transaction_day",
+      "Coefficient": 0.0626
+    },
+    {
+      "Feature": "previousChargebackHistory",
+      "Coefficient": -0.0482
+    }
+  ],
+  "top_features_rf": [
+    {
+      "Feature": "transactionAmount",
+      "Importance": 0.3676
+    },
+    {
+      "Feature": "country",
+      "Importance": 0.1191
+    },
+    {
+      "Feature": "transactionVelocity",
+      "Importance": 0.085
+    },
+    {
+      "Feature": "transaction_hour",
+      "Importance": 0.0825
+    },
+    {
+      "Feature": "transaction_day",
+      "Importance": 0.0765
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "total_rows": 5000,
+  "total_cols": 14,
+  "fraud_count": 2638,
+  "fraud_pct": 52.76,
+  "imbalance_ratio": 0.9,
+  "missing_values": 0,
+  "outlier_features": 1,
+  "corr_top": {
+    "transactionAmount": 0.2722909124225024,
+    "transactionVelocity": 0.002790451956792621
+  },
+  "top_countries": {
+    "Guinea": 45,
+    "Virgin Islands": 45,
+    "South Sudan": 33,
+    "Fiji": 31,
+    "Ghana": 31
+  },
+  "peak_fraud_hour": 2,
+  "peak_fraud_rate": 58.29
+}

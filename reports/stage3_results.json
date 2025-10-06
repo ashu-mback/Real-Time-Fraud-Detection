@@ -1,0 +1,99 @@
+{
+  "best_model": "Random Forest (Baseline)",
+  "best_auc": 0.6931,
+  "best_recall": 0.7576,
+  "improvement_over_baseline": 0.0,
+  "all_models": [
+    {
+      "Model": "Random Forest (Baseline)",
+      "Accuracy": 0.677,
+      "Precision": 0.6723,
+      "Recall": 0.7576,
+      "F1-Score": 0.7124,
+      "AUC-ROC": 0.6931,
+      "Avg_Prediction_Time_ms": 0.13
+    },
+    {
+      "Model": "XGBoost-SMOTE-Tomek",
+      "Accuracy": 0.652,
+      "Precision": 0.6625,
+      "Recall": 0.6951,
+      "F1-Score": 0.6784,
+      "AUC-ROC": 0.6872,
+      "Avg_Prediction_Time_ms": 0.01
+    },
+    {
+      "Model": "XGBoost-SMOTE",
+      "Accuracy": 0.65,
+      "Precision": 0.6578,
+      "Recall": 0.7027,
+      "F1-Score": 0.6795,
+      "AUC-ROC": 0.6756,
+      "Avg_Prediction_Time_ms": 0.01
+    },
+    {
+      "Model": "XGBoost-Undersampled",
+      "Accuracy": 0.635,
+      "Precision": 0.6506,
+      "Recall": 0.6667,
+      "F1-Score": 0.6586,
+      "AUC-ROC": 0.6734,
+      "Avg_Prediction_Time_ms": 0.02
+    },
+    {
+      "Model": "XGBoost-Baseline",
+      "Accuracy": 0.644,
+      "Precision": 0.6478,
+      "Recall": 0.714,
+      "F1-Score": 0.6793,
+      "AUC-ROC": 0.673,
+      "Avg_Prediction_Time_ms": 0.02
+    },
+    {
+      "Model": "XGBoost-ClassWeighted",
+      "Accuracy": 0.654,
+      "Precision": 0.6631,
+      "Recall": 0.7008,
+      "F1-Score": 0.6814,
+      "AUC-ROC": 0.6668,
+      "Avg_Prediction_Time_ms": 0.02
+    },
+    {
+      "Model": "Logistic Regression (Baseline)",
+      "Accuracy": 0.653,
+      "Precision": 0.6648,
+      "Recall": 0.6913,
+      "F1-Score": 0.6778,
+      "AUC-ROC": 0.6631,
+      "Avg_Prediction_Time_ms": 0.0
+    }
+  ],
+  "imbalance_techniques_tested": [
+    "Class Weights",
+    "SMOTE",
+    "Random Undersampling",
+    "SMOTE-Tomek"
+  ],
+  "top_features_xgb": [
+    {
+      "Feature": "transactionAmount",
+      "Importance": 0.15399999916553497
+    },
+    {
+      "Feature": "isInternational",
+      "Importance": 0.14010000228881836
+    },
+    {
+      "Feature": "paymentMethod",
+      "Importance": 0.12039999663829803
+    },
+    {
+      "Feature": "transaction_day",
+      "Importance": 0.07020000368356705
+    },
+    {
+      "Feature": "transaction_hour",
+      "Importance": 0.06790000200271606
+    }
+  ]
+}

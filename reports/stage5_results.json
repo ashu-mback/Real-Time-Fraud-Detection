@@ -1,0 +1,46 @@
+{
+  "latency_benchmarks": {
+    "mean_ms": 137.2414,
+    "median_ms": 133.4333,
+    "p95_ms": 155.8277,
+    "p99_ms": 208.7001,
+    "min_ms": 124.5708,
+    "max_ms": 216.2216,
+    "std_ms": 15.8054
+  },
+  "sla_compliance": {
+    "target_ms": 200,
+    "p99_latency_ms": 208.7001,
+    "compliant": false,
+    "margin_ms": -8.700099999999992
+  },
+  "throughput_analysis": {
+    "single_thread_tps": 7.29,
+    "target_tps": 10000,
+    "required_concurrency_mean": 1373,
+    "required_concurrency_p95": 1559,
+    "achievable": false
+  },
+  "streaming_simulation": {
+    "total_transactions": 200,
+    "fraud_rate": 0.1,
+    "actual_fraud_count": 21,
+    "predicted_fraud_count": 20,
+    "stream_throughput_tps": 13.973509558700313,
+    "metrics": {
+      "Model": "Streaming-RF-Tuned",
+      "Accuracy": 0.865,
+      "Precision": 0.35,
+      "Recall": 0.3333,
+      "F1-Score": 0.3415,
+      "AUC-ROC": 0.5423
+    }
+  },
+  "api_readiness": {
+    "fastapi_available": false,
+    "pydantic_available": false,
+    "deployment_ready": false,
+    "api_file": "fraud_api.py",
+    "optimal_threshold": 0.44
+  }
+}
